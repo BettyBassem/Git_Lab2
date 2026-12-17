@@ -5,7 +5,8 @@ import java.util.System;
 class HelloWorld{
 	public static void main(String[] args){
 		System.out.println("HelloWorld");
-		System.out.println("i'm betty");
+		System.out.println("HelloFromYousef");
+		System.out.println("I'm George");
 	}
 	
 }
